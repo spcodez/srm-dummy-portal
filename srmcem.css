@@ -1,0 +1,25 @@
+*{
+    background-color: aqua;
+}
+#demo1{
+    text-align: left;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    display: inline;
+}
+#demo2{
+    text-align: center;
+    font-size: larger;
+    background-color: mediumaquamarine;
+
+}
+.demo3{
+    text-transform: capitalize;
+    text-align: center;
+    background-color: beige;
+}
+.demo4{
+    color: rgb(43, 112, 114);
+    border: 0cqmax;
+    border-radius: 30%;
+
+}
